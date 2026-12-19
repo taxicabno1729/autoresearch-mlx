@@ -5,7 +5,10 @@ description = "Apple Silicon MLX port of Karpathy's autoresearch"
 readme = "README.md"
 requires-python = ">=3.10,<3.14"
 dependencies = [
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.5.0",
     "mlx>=0.30.0",
+    "mlx-lm>=0.31.2",
     "numpy>=2.2.6",
     "pyarrow>=21.0.0",
     "regex>=2025.7.34",
